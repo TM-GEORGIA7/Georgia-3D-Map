@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VEO · Грузия в 3D</title>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css">
+<style>
+body{margin:0;color:#153544;font:15px system-ui;background:#dae6e7}
+#map{position:absolute;inset:0}
+aside{position:absolute;top:16px;left:16px;width:min(310px,calc(100vw - 106px));padding:16px;background:#fffffff5;border-radius:18px;box-shadow:0 8px 36px #1233}
+strong{letter-spacing:2px;color:#007762}
+h1{font-size:21px;margin:6px 0 12px}
+nav{display:flex;flex-wrap:wrap;gap:5px}
+button{border:none;padding:10px 12px;background:#e9eff0;color:inherit;border-radius:10px;cursor:pointer;font-weight:600}
+button:hover{background:#c8e5de}
+button[aria-pressed=true]{background:#006b58;color:white}
+output{display:block;margin-top:12px;font-size:13px}
+</style>
+<div id="map"></div>
+<aside><strong>VEO / GE</strong><h1>Грузия в 3D</h1>
+<nav id="cities"></nav>
+<output id="status" aria-live="polite">Загрузка карты…</output></aside>
+<script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+<script src="map.js"></script>
+</html>
