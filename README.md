@@ -2,7 +2,15 @@
 
 ## 🌐 Live Website — [VEO.GE](https://veo.ge)
 
-**🏙️ Explore Georgia’s Real Estate in 3D**
+**🏙️ **[Open the interactive 3D map](https://tm-georgia7.github.io/Georgia-3D-Map/)** · [Batumi](https://tm-georgia7.github.io/Georgia-3D-Map/#16.4/41.652/41.635/-24/58) · [Tbilisi](https://tm-georgia7.github.io/Georgia-3D-Map/#16.4/41.693/44.8015/25/58)
+
+| Batumi · Black Sea waterfront | Tbilisi · Old town and river |
+| --- | --- |
+| [![Batumi towers rising above low-rise blocks](batumi.png)](https://tm-georgia7.github.io/Georgia-3D-Map/#16.4/41.652/41.635/-24/58) | [![Tbilisi buildings along the river](tbilisi.png)](https://tm-georgia7.github.io/Georgia-3D-Map/#16.4/41.693/44.8015/25/58) |
+
+Select either image to open its camera view. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) via [OpenFreeMap](https://openfreemap.org) and [OpenMapTiles](https://openmaptiles.org).
+
+Explore Georgia’s Real Estate in 3D**
 
 Explore Georgia’s buildings in 3D. Start on the Batumi waterfront, rotate the view to compare towers, then zoom out and follow a road into a village. Our goal is to make a small rural home as easy to explore as a city landmark.
 
@@ -16,6 +24,24 @@ Explore Georgia’s buildings in 3D. Start on the Batumi waterfront, rotate the 
 - **Share a view.** Copy the page URL to preserve the location, zoom, tilt and rotation.
 - **Choose a language.** English is the default. Choose ქართული for Georgian. The browser remembers your preference. Place names fall back to English or transliterated labels when Georgian data is missing.
 
+## Why this map matters
+
+A skyline tells only part of the story. We want people to be able to explore how individual buildings fit into their surroundings, from a tower on the Black Sea coast to a cluster of homes along a village road. A small, open viewer makes it easier to check which places are represented and where better data is needed.
+
+## Who can use it
+
+- **Residents and visitors** can explore a neighborhood from different angles and share a view.
+- **Architects and real estate professionals** can compare the apparent scale of nearby buildings before a site visit. Use surveyed measurements for design decisions.
+- **Researchers and local mappers** can flag missing footprints or questionable height estimates.
+- **Developers** can adapt the viewer, add a camera preset or improve the Georgian and English controls.
+
+## How we plan to use Codex
+
+1. **Rendering performance.** Profile dense scenes in Batumi and Tbilisi, then compare frame times before and after changes to 3D rendering.
+2. **Geographic data.** Build checks for missing heights, duplicate footprints and invalid coordinates. Flag uncertain records for human review.
+3. **Testing and maintenance.** Add browser tests for language switching, building selection, shared camera links and mobile controls. Use Codex to review proposed changes and draft release notes.
+
+
 ## Roadmap | What we want to build next
 
 These are planned improvements. Availability depends on contributions and reliable, openly licensed data.
@@ -27,6 +53,10 @@ These are planned improvements. Availability depends on contributions and reliab
 | Open a building profile | Read a short description, building type, floor count and construction year where documented. Check sources and distinguish measured heights from estimates. |
 | Follow new construction | Explore new residential complexes and distinguish planned buildings from those under construction or completed. |
 | Compare neighborhoods | Compare building heights and density across urban and rural areas. |
+
+## Longer-term ideas
+
+After improving village coverage and building profiles, we want to explore optional layers for historic landmarks, roads and public transport. Each layer would need an open data source, attribution and a visible update date.
 
 ## Help map a village
 
