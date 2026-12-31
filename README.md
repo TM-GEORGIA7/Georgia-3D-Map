@@ -1,6 +1,6 @@
-# Georgia 3D Map
+# Georgia 3D Map | Explore building heights
 
-A standalone city explorer for [VEO](https://veo.ge). Start in Batumi, switch to Tbilisi or Kutaisi, or zoom out to Georgia. The interface is in Russian.
+Explore the skyline of Georgia in 3D. Select a building to inspect its estimated model height, rotate the camera to compare neighboring towers and use the color scale to spot taller structures. A standalone project for [VEO](https://veo.ge). Start in Batumi, switch to Tbilisi or Kutaisi, or zoom out to Georgia. English is the default. Choose ქართული for Georgian. The browser remembers your preference. Place names fall back to English or transliterated labels when Georgian data is missing.
 
 ## Run
 
@@ -16,6 +16,7 @@ MapLibre GL JS 5.24.0 renders the OpenFreeMap Liberty style. Credits: [OpenFreeM
 
 ## Contribute
 
-Add city centers in map.js as [longitude, latitude]. Check each city, the national overview, the 3D toggle and a building popup before opening a pull request. Include browser and zoom level for rendering issues.
+Add city centers in map.js as [longitude, latitude] and add both translations in the same order. Check each city, the national overview, the 3D toggle and a building popup before opening a pull request. Include browser and zoom level for rendering issues.
 
 MIT applies to this repository's code. External libraries and map data retain their own licenses.
+

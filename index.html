@@ -1,25 +1,31 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VEO · Грузия в 3D</title>
+<title>Georgia · 3D Buildings</title>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css">
 <style>
-body{margin:0;color:#153544;font:15px system-ui;background:#dae6e7}
+body{margin:0;color:#133444;font:14px system-ui;background:#d4e6ed}
 #map{position:absolute;inset:0}
-aside{position:absolute;top:16px;left:16px;width:min(310px,calc(100vw - 106px));padding:16px;background:#fffffff5;border-radius:18px;box-shadow:0 8px 36px #1233}
-strong{letter-spacing:2px;color:#007762}
-h1{font-size:21px;margin:6px 0 12px}
-nav{display:flex;flex-wrap:wrap;gap:5px}
-button{border:none;padding:10px 12px;background:#e9eff0;color:inherit;border-radius:10px;cursor:pointer;font-weight:600}
+aside{position:absolute;top:12px;left:12px;width:min(325px,calc(100vw - 94px));padding:14px;background:#fffffff5;border-radius:17px;box-shadow:0 7px 35px #1233;max-height:80dvh;overflow:auto}
+header,nav,footer{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+strong{letter-spacing:2px;color:#007762;margin-right:auto}
+h1{font-size:clamp(19px,4vw,25px);margin:6px 0 12px;letter-spacing:-.5px}
+button{border:0;padding:9px 11px;background:#ebf1f3;color:inherit;border-radius:9px;cursor:pointer;font:600 13px system-ui}
 button:hover{background:#c8e5de}
 button[aria-pressed=true]{background:#006b58;color:white}
-output{display:block;margin-top:12px;font-size:13px}
+footer{margin-top:14px;font-size:12px}
+i{flex:1;min-width:55px;height:8px;background:linear-gradient(90deg,#f6f1df,#97cec6,#188d88,#125374);border-radius:6px}
+output{display:block;margin-top:9px;font-size:13px}
 </style>
 <div id="map"></div>
-<aside><strong>VEO / GE</strong><h1>Грузия в 3D</h1>
-<nav id="cities"></nav>
-<output id="status" aria-live="polite">Загрузка карты…</output></aside>
+<aside>
+<header><strong>VEO / GE</strong><button lang="en" id="en">EN</button><button lang="ka" id="ka">ქართული</button></header>
+<h1>3D Buildings in Georgia</h1>
+<nav></nav>
+<footer><span id="scale"></span><span>0</span><i></i><span id="high"></span></footer>
+<output aria-live="polite">Loading 3D buildings…</output>
+</aside>
 <script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
 <script src="map.js"></script>
 </html>
